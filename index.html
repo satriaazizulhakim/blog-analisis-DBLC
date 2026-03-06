@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Blog Sistem Informasi Perpustakaan</title>
+
+<p>nama : satria azizul hakim</p>
+<p>kelas: 2D</p>
+<p>npm  : 25781102</p>
+
+<style>
+
+body{
+font-family: Arial, sans-serif;
+margin:0;
+background:#f4f6f9;
+line-height:1.6;
+}
+
+header{
+background:#2c3e50;
+color:white;
+text-align:center;
+padding:25px;
+}
+
+nav{
+background:#34495e;
+text-align:center;
+padding:10px;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin:0 15px;
+font-weight:bold;
+}
+
+nav a:hover{
+text-decoration:underline;
+}
+
+.container{
+width:80%;
+margin:auto;
+margin-top:20px;
+}
+
+.post{
+background:white;
+padding:25px;
+margin-bottom:20px;
+border-radius:8px;
+box-shadow:0 2px 5px rgba(0,0,0,0.1);
+}
+
+h2{
+color:#2c3e50;
+}
+
+pre{
+background:#eee;
+padding:15px;
+border-radius:5px;
+overflow:auto;
+}
+
+footer{
+background:#2c3e50;
+color:white;
+text-align:center;
+padding:15px;
+margin-top:30px;
+}
+
+</style>
+
+</head>
+<body>
+
+<header>
+<h1>Blog Sistem Informasi Perpustakaan Digital</h1>
+<p>Analisis dan Perancangan Sistem Perpustakaan</p>
+</header>
+
+<nav>
+<a href="#">Home</a>
+<a href="#">Artikel</a>
+<a href="#">Materi</a>
+<a href="#">Kontak</a>
+</nav>
+
+<div class="container">
+
+<div class="post">
+<h2>Pendahuluan</h2>
+<p>
+Perpustakaan merupakan salah satu sumber informasi penting dalam dunia pendidikan.
+Namun banyak perpustakaan masih menggunakan sistem pencatatan manual menggunakan buku besar.
+Hal ini sering menimbulkan masalah seperti kesalahan pencatatan dan kesulitan dalam mencari data buku.
+</p>
+
+<p>
+Dengan perkembangan teknologi informasi, sistem perpustakaan dapat dikembangkan menjadi
+<b>Sistem Informasi Perpustakaan Digital</b> yang mampu mengelola data buku,
+anggota, serta transaksi peminjaman secara lebih cepat dan efisien.
+</p>
+</div>
+
+<div class="post">
+<h2>Fase 1: Studi Awal (Analisis Situasi)</h2>
+
+<h3>Masalah yang Ditemukan</h3>
+<ul>
+<li>Pencatatan peminjaman masih menggunakan buku besar.</li>
+<li>Sering terjadi kesalahan dalam pencatatan.</li>
+<li>Pencarian data buku membutuhkan waktu lama.</li>
+<li>Riwayat peminjaman anggota sulit dilacak.</li>
+</ul>
+
+<h3>Tujuan Sistem</h3>
+<p>
+Membangun sistem informasi perpustakaan digital yang dapat
+mengelola data perpustakaan secara terkomputerisasi.
+</p>
+
+<h3>Ruang Lingkup Sistem</h3>
+<ul>
+<li>Pengelolaan data buku</li>
+<li>Pengelolaan data anggota</li>
+<li>Transaksi peminjaman dan pengembalian buku</li>
+</ul>
+
+</div>
+
+<div class="post">
+<h2>Fase 2: Perancangan Basis Data</h2>
+
+<h3>Entitas Sistem</h3>
+<ul>
+<li>Buku</li>
+<li>Anggota</li>
+<li>Peminjaman</li>
+</ul>
+
+<h3>Atribut Entitas</h3>
+
+<p><b>Buku</b></p>
+<ul>
+<li>ISBN</li>
+<li>Judul</li>
+<li>Pengarang</li>
+</ul>
+
+<p><b>Anggota</b></p>
+<ul>
+<li>ID Anggota</li>
+<li>Nama</li>
+<li>Alamat</li>
+</ul>
+
+<p><b>Peminjaman</b></p>
+<ul>
+<li>ID Peminjaman</li>
+<li>Tanggal Peminjaman</li>
+<li>Tanggal Pengembalian</li>
+</ul>
+
+<h3>Hubungan Antar Entitas</h3>
+<p>
+Satu anggota dapat meminjam banyak buku. Setiap transaksi peminjaman
+akan mencatat anggota yang meminjam serta buku yang dipinjam.
+</p>
+
+</div>
+
+<div class="post">
+<h2>Fase 3: Implementasi Sistem</h2>
+
+<p>Pembuatan tabel database menggunakan SQL.</p>
+
+<pre>
+CREATE TABLE buku (
+isbn CHAR(13) PRIMARY KEY,
+judul VARCHAR(200),
+pengarang VARCHAR(100)
+);
+</pre>
+
+<p>Data awal yang digunakan dalam sistem:</p>
+
+<ul>
+<li>5 data buku</li>
+<li>3 data anggota</li>
+<li>2 data transaksi peminjaman</li>
+</ul>
+
+</div>
+
+<div class="post">
+<h2>Fase 4: Pengujian dan Evaluasi Sistem</h2>
+
+<h3>Skenario Pengujian</h3>
+
+<p><b>1. Pencarian Buku</b></p>
+<p>Pengguna dapat mencari buku berdasarkan judul.</p>
+
+<p><b>2. Proses Peminjaman Buku</b></p>
+<p>Sistem mencatat transaksi peminjaman buku oleh anggota.</p>
+
+<p><b>3. Riwayat Peminjaman Anggota</b></p>
+<p>Sistem menampilkan riwayat buku yang pernah dipinjam oleh anggota.</p>
+
+</div>
+
+<div class="post">
+<h2>Kesimpulan</h2>
+<p>
+Sistem informasi perpustakaan digital dapat membantu meningkatkan efisiensi
+pengelolaan data perpustakaan. Dengan sistem berbasis database,
+data buku, anggota, serta transaksi peminjaman dapat dikelola
+secara lebih cepat, akurat, dan terorganisir.
+</p>
+</div>
+
+</div>
+
+<footer>
+<p>© 2026 Blog Sistem Informasi Perpustakaan</p>
+</footer>
+
+</body>
+</html>
